@@ -1,0 +1,90 @@
+body {
+    font-family: system-ui, sans-serif;
+    background: #f4f4f4;
+    margin: 0;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+/* ОБЁРТКА ЗАЛА */
+.hall {
+    display: flex;
+    justify-content: center;
+}
+
+/* ВСЕ РЯДЫ */
+#hall-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 100%;
+}
+
+/* ОДИН РЯД */
+.hall-row {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-bottom: 4px;
+}
+
+/* GRID С МЕСТАМИ */
+.hall-row__grid {
+    display: grid;
+    gap: 4px;
+    width: max-content;
+    margin: 0 auto;
+}
+
+/* МЕСТО */
+.seat {
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    border: none;
+    font-size: 11px;
+    cursor: pointer;
+}
+
+.seat.free {
+    background: #e0e0e0;
+}
+
+.seat.free:hover {
+    background: #cfcfcf;
+}
+
+.seat.busy {
+    background: #777;
+    color: #fff;
+    cursor: not-allowed;
+}
+
+.seat.selected {
+    background: #2ecc71;
+    color: #fff;
+}
+
+/* ТЕКСТ */
+.hall-text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 10px;
+    color: #777;
+    pointer-events: none;
+}
+
+.hall-text.scene {
+    font-weight: 600;
+    color: #333;
+}
+
+/* СКРЫВАЕМ ИСТОЧНИК */
+#legacy-hall {
+    display: none;
+}
